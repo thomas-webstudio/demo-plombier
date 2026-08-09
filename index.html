@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Site de démonstration professionnel pour artisan plombier.">
+  <title>AquaNova Plomberie — Démo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="demo-banner">
+    Site de démonstration — entreprise fictive
+  </div>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="#top" class="logo">
+        <span class="logo-mark">A</span>
+        <span>
+          <strong>AquaNova</strong>
+          <small>Plomberie & dépannage</small>
+        </span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#realisations">Réalisations</a>
+        <a href="#avis">Avis</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:+33123456789" class="phone">01 23 45 67 89</a>
+        <button class="btn btn-primary open-quote">Devis gratuit</button>
+      </div>
+
+      <button class="menu-btn" aria-label="Ouvrir le menu">☰</button>
+    </div>
+
+    <div class="mobile-menu">
+      <a href="#services">Services</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#avis">Avis</a>
+      <a href="#contact">Contact</a>
+      <button class="btn btn-primary open-quote">Demander un devis</button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="badge">Plombier local • Intervention rapide</span>
+          <h1>Un problème de plomberie ? On s’en occupe.</h1>
+          <p>
+            Fuite, canalisation bouchée, chauffe-eau ou rénovation.
+            Une intervention claire, rapide et sans mauvaise surprise.
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-large open-quote">Demander un devis</button>
+            <a href="tel:+33123456789" class="btn btn-secondary btn-large">Appeler maintenant</a>
+          </div>
+
+          <div class="hero-proof">
+            <div>
+              <strong>4,9/5</strong>
+              <span>avis fictifs</span>
+            </div>
+            <div>
+              <strong>7j/7</strong>
+              <span>dépannage*</span>
+            </div>
+            <div>
+              <strong>Local</strong>
+              <span>Versailles & alentours</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card reveal">
+          <div class="hero-card-head">
+            <span class="status-dot"></span>
+            Disponible aujourd’hui
+          </div>
+
+          <h2>Besoin d’une intervention ?</h2>
+          <p>Choisissez votre problème.</p>
+
+          <div class="quick-list">
+            <button data-service="Fuite d’eau">💧 Fuite d’eau <span>→</span></button>
+            <button data-service="Canalisation bouchée">🛠️ Canalisation bouchée <span>→</span></button>
+            <button data-service="Chauffe-eau">🔥 Chauffe-eau <span>→</span></button>
+            <button data-service="Salle de bain">🚿 Salle de bain <span>→</span></button>
+          </div>
+
+          <small>*Informations de démonstration à remplacer pour un vrai artisan.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div>✓ Devis clair</div>
+        <div>✓ Contact direct</div>
+        <div>✓ Intervention locale</div>
+        <div>✓ Travail soigné</div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Services</span>
+          <h2>Les prestations essentielles</h2>
+          <p>Le client comprend immédiatement ce que l’artisan peut faire.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon">💧</div>
+            <h3>Fuite & dépannage</h3>
+            <p>Recherche et réparation de fuite, robinetterie, chasse d’eau et raccordements.</p>
+            <button data-service="Fuite d’eau">Demander un devis →</button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">🛠️</div>
+            <h3>Débouchage</h3>
+            <p>Évier, douche, lavabo, WC et canalisations bouchées.</p>
+            <button data-service="Canalisation bouchée">Demander un devis →</button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">🔥</div>
+            <h3>Chauffe-eau</h3>
+            <p>Installation, remplacement, entretien et dépannage.</p>
+            <button data-service="Chauffe-eau">Demander un devis →</button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">🚿</div>
+            <h3>Salle de bain</h3>
+            <p>Installation sanitaire et rénovation complète ou partielle.</p>
+            <button data-service="Salle de bain">Parler du projet →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="realisations">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Réalisations</span>
+          <h2>Quelques exemples de travaux</h2>
+          <p>Sur un vrai site, on met uniquement les vraies photos du client.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-image project-one">
+              <span>Photo client</span>
+            </div>
+            <div class="project-body">
+              <small>Rénovation</small>
+              <h3>Salle de bain complète</h3>
+              <p>Remplacement des sanitaires, robinetterie et raccordements.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image project-two">
+              <span>Photo client</span>
+            </div>
+            <div class="project-body">
+              <small>Installation</small>
+              <h3>Remplacement chauffe-eau</h3>
+              <p>Dépose de l’ancien équipement et pose du nouveau ballon.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image project-three">
+              <span>Photo client</span>
+            </div>
+            <div class="project-body">
+              <small>Dépannage</small>
+              <h3>Réparation de fuite</h3>
+              <p>Recherche de la fuite puis remplacement de la pièce défectueuse.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="avis">
+      <div class="container reviews-grid">
+        <div class="section-head reveal">
+          <span class="eyebrow">Avis</span>
+          <h2>Des clients rassurés avant d’appeler</h2>
+          <p>Des avis simples et lisibles. Pas besoin d’en mettre quinze.</p>
+        </div>
+
+        <div class="reviews reveal">
+          <article class="review active">
+            <div class="stars">★★★★★</div>
+            <p>“Intervention rapide et très professionnelle. Tout a été expliqué avant les travaux.”</p>
+            <strong>Jean M.</strong>
+            <small>Avis fictif</small>
+          </article>
+
+          <article class="review">
+            <div class="stars">★★★★★</div>
+            <p>“Ponctuel, travail propre et prix annoncé à l’avance. Très satisfait.”</p>
+            <strong>Claire L.</strong>
+            <small>Avis fictif</small>
+          </article>
+
+          <article class="review">
+            <div class="stars">★★★★★</div>
+            <p>“Notre salle de bain a été rénovée proprement et dans les délais annoncés.”</p>
+            <strong>Romain B.</strong>
+            <small>Avis fictif</small>
+          </article>
+
+          <div class="review-controls">
+            <button class="prev-review">←</button>
+            <span class="review-index">1 / 3</span>
+            <button class="next-review">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section area">
+      <div class="container area-grid">
+        <div class="area-copy reveal">
+          <span class="eyebrow">Zone d’intervention</span>
+          <h2>Versailles et alentours</h2>
+          <p>
+            Versailles, Le Chesnay-Rocquencourt, Viroflay, Buc,
+            Saint-Cyr-l’École et communes voisines.
+          </p>
+          <button class="btn btn-primary open-quote">Vérifier ma commune</button>
+        </div>
+
+        <div class="area-card reveal">
+          <div class="map-circle">
+            <span>📍</span>
+          </div>
+          <strong>Intervention locale</strong>
+          <p>Une zone claire aide aussi le référencement local du site.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <span class="eyebrow">Contact</span>
+          <h2>Parlez-nous de votre besoin</h2>
+          <p>
+            Le client peut appeler directement ou remplir un formulaire court.
+            C’est tout ce dont un site d’artisan a vraiment besoin.
+          </p>
+
+          <div class="contact-details">
+            <a href="tel:+33123456789">📞 01 23 45 67 89</a>
+            <a href="mailto:contact@aquanova-demo.fr">✉ contact@aquanova-demo.fr</a>
+            <span>🕒 Lun–Sam : 8h–19h*</span>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <label>
+            Nom
+            <input type="text" required placeholder="Votre nom">
+          </label>
+
+          <label>
+            Téléphone
+            <input type="tel" required placeholder="06 12 34 56 78">
+          </label>
+
+          <label>
+            Votre besoin
+            <select required>
+              <option value="">Choisir</option>
+              <option>Fuite d’eau</option>
+              <option>Canalisation bouchée</option>
+              <option>Chauffe-eau</option>
+              <option>Salle de bain</option>
+              <option>Autre</option>
+            </select>
+          </label>
+
+          <label>
+            Message
+            <textarea rows="4" placeholder="Décrivez votre besoin"></textarea>
+          </label>
+
+          <button class="btn btn-primary" type="submit">Envoyer la demande</button>
+          <small>Formulaire de démonstration : aucun message n’est réellement envoyé.</small>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#top" class="logo footer-logo">
+          <span class="logo-mark">A</span>
+          <span>
+            <strong>AquaNova</strong>
+            <small>Plomberie & dépannage</small>
+          </span>
+        </a>
+        <p>Entreprise fictive utilisée uniquement pour présenter ce modèle.</p>
+      </div>
+
+      <div>
+        <strong>Navigation</strong>
+        <a href="#services">Services</a>
+        <a href="#realisations">Réalisations</a>
+        <a href="#avis">Avis</a>
+      </div>
+
+      <div>
+        <strong>Contact</strong>
+        <span>01 23 45 67 89</span>
+        <span>Versailles, France</span>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      © <span id="year"></span> AquaNova — Site de démonstration.
+    </div>
+  </footer>
+
+  <div class="quote-modal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+
+    <div class="modal-box">
+      <button class="close-modal">×</button>
+
+      <span class="eyebrow">Devis gratuit</span>
+      <h2>Quel est votre besoin ?</h2>
+      <p>Choisissez un service puis laissez vos coordonnées.</p>
+
+      <div class="modal-services">
+        <button data-value="Fuite d’eau">💧 Fuite d’eau</button>
+        <button data-value="Canalisation bouchée">🛠️ Débouchage</button>
+        <button data-value="Chauffe-eau">🔥 Chauffe-eau</button>
+        <button data-value="Salle de bain">🚿 Salle de bain</button>
+      </div>
+
+      <label>
+        Nom
+        <input type="text" id="quoteName" placeholder="Votre nom">
+      </label>
+
+      <label>
+        Téléphone
+        <input type="tel" id="quotePhone" placeholder="06 12 34 56 78">
+      </label>
+
+      <label>
+        Message
+        <textarea id="quoteMessage" rows="4" placeholder="Décrivez rapidement le besoin"></textarea>
+      </label>
+
+      <button class="btn btn-primary submit-quote">Envoyer ma demande</button>
+      <small>Aucune donnée n’est réellement envoyée dans cette démo.</small>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
